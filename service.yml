@@ -9,7 +9,7 @@ scalable: false
 options:
 - version: '5'
   tag: '5.2.3'
-  digest: sha256:64293e1f91d6509e9530d51059b1d45a31d3e4b38ead27cc9648b915b061ba2c
+  digest: sha256:fdc649bd0f1aeef696807e6fe26fb727ccb82aea8505cf2740719b0132ab4fcd
   default: true
 
 endpoints:
